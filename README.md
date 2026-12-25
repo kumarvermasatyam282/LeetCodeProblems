@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1140-stone-game-ii) |
 | [1154-day-of-the-year](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1154-day-of-the-year) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0110-balanced-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1254-number-of-closed-islands) |
 | [3310-remove-methods-from-project](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/3310-remove-methods-from-project) |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0067-add-binary) |
+| [0672-bulb-switcher-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/kumarvermasatyam282/LeetCodeProblems/tree/master/1254-number-of-closed-islands) |
